@@ -1,0 +1,5 @@
+﻿account,scope,workflow,sample,access,owner,feedback,retest,blocker,buying,evidence,pilot_stage,purchase_path,missing
+虚构海桥,葡语意向确认,1,?,?,?,?,?,?,?,模拟第1日 官网只有申请流程,候选账户,待核实,sample / access / owner / feedback / retest / blocker
+虚构小溪,工单路由,1,1,1,1,1,1,0,?,模拟第2日 运营确认可用模拟工单，周四复测，采购未谈,有效共测机会,待核实,
+虚构岭南,口语听测,1,1,1,1,1,?,0,1,模拟第2日 负责人提到采购流程，未约复测,共测待核实,有路径，待单独评估,retest
+虚构远帆,大量外呼,1,1,1,1,0,0,0,1,模拟第3日 仅愿采购成品，拒绝逐条反馈,暂停,有路径，待单独评估,feedback / retest

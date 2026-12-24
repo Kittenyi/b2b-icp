@@ -1,0 +1,5 @@
+﻿account,scope,workflow,scale,integration,timing,pain,owner,feasible,next_step,blocker,evidence,fit,coverage,stage,missing
+虚构云帆工单,文本分类,1,1,1,1,?,?,?,?,?,模拟A 产品页及招聘显示规模和集成窗口，尚无对话,100,100,目标账户,pain / owner / feasible / next_step / blocker
+虚构南湾信贷,葡语外呼,1,1,1,?,1,1,1,1,0,模拟B 访谈确认线索积压、主管牵头、授权范围与接口可行，双方约定下周二复核样本,80,80,早期有效商机,
+虚构星河玩具,全离线对话,1,1,0,1,1,1,0,1,1,模拟C 客户禁止联网且供应商只提供云端,80,100,暂停,feasible / blocker / integration
+虚构林间仓储,盘点软件,1,?,1,?,1,1,?,?,?,模拟D 仓长确认漏盘，待核对ERP权限和试点日期,55,55,需求核实,feasible / next_step / blocker

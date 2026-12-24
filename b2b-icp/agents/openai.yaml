@@ -1,0 +1,4 @@
+interface:
+  display_name: "B2B 客户开发与商机判断"
+  short_description: "从客户官网找销售切入点，区分共测伙伴与采购商机，设计首访"
+  default_prompt: "用 $b2b-icp 分析这个潜在客户的官网，给出首攻场景、联系人角色、首封消息和验证计划。"
